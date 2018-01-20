@@ -7,8 +7,6 @@
 > https://vsupalov.com/docker-env-vars/
 
 
-
-
 #### 如何使用 username，password 调用 Gitlab Users API
 > http://python-gitlab.readthedocs.io/en/stable/api-usage.html
 
@@ -16,18 +14,12 @@
 > http://python-gitlab.readthedocs.io/en/stable/api-usage.html
 > https://gist.github.com/gpocentek/bd4c3fbf8a6ce226ebddc4aad6b46c0a
 
-
-
 #### mongodb
 > https://hub.docker.com/_/mongo/
 
 #### mongo-express
 > https://github.com/mongo-express/mongo-express-docker/tree/c65871c94790ca0446ec222c5961a2d01c701cc0
 > https://github.com/mongo-express/mongo-express
-
-
-文档
------------
 
 gitlab-runner自动注册方案：
 > https://github.com/ayufan/gitlab-ci-multi-runner/blob/master/docs/configuration/advanced-configuration.md
