@@ -49,3 +49,7 @@ API获取Jenkins.crumb_token方案
 
 gitlab-runner的config高级配置
 > https://docs.gitlab.com/runner/configuration/advanced-configuration.html
+
+
+network只针对于cache的容器，针对于这一特性，使gitlab-runner容器的network_mode使用host网络，让www.gci.cn域名在host机上查找，解决域名未备案，找不到域名的问题，另：不依赖域名备案，让服务器更模块化
+> https://gitlab.com/gitlab-org/gitlab-runner/issues/2699
