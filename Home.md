@@ -43,3 +43,6 @@ API获取Jenkins.crumb_token方案
 
 针对gitlab-runner自动化注册的套路
 > https://gitlab.com/gitlab-org/gitlab-ce/issues/24030
+
+针对runner自动化问题，被贡献的方案，但是没有被merge
+> https://gitlab.com/gitlab-org/gitlab-ce/merge_requests/6642
