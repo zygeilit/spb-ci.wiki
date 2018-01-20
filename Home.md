@@ -40,3 +40,6 @@ API注册Jenkins.Credentials方案
 
 API获取Jenkins.crumb_token方案
 > https://support.cloudbees.com/hc/en-us/articles/219257077-CSRF-Protection-Explained
+
+针对gitlab-runner自动化注册的套路
+> https://gitlab.com/gitlab-org/gitlab-ce/issues/24030
